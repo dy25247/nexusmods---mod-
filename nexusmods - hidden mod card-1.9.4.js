@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         nexusmods - hidden mod card
 // @name:zh-CN         nexusmods - 隐藏mod卡片
-// @namespace    https://github.com/dy25247
-// @version      1.9.4
+// @namespace    https://github.com/dy25247/nexusmods---mod-
+// @version      0.1.0
 // @description  on nexusmods web, u can choose to hide certain mod cards (originally created by DeepSeek, modified and improved by Doubao)
 // @description:zh-CN  在nexusmods网站中,可选择隐藏某些mod卡片(DeepSeek制作,豆包修改完善)
 // @icon https://next.nexusmods.com/assets/images/default/logo-emblem.svg
@@ -12,8 +12,8 @@
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @license      GPL-3.0
-// @downloadURL https://update.greasyfork.org/scripts/592240/nexusmods%20-%20hidden%20mod%20card.user.js
-// @updateURL https://update.greasyfork.org/scripts/592240/nexusmods%20-%20hidden%20mod%20card.meta.js
+// @downloadURL https://update.greasyfork.org.cn/scripts/592240/nexusmods%20-%20hidden%20mod%20card.user.js
+// @updateURL https://update.greasyfork.org.cn/scripts/592240/nexusmods%20-%20hidden%20mod%20card.meta.js
 // ==/UserScript==
 (function() {
     'use strict';
